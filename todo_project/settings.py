@@ -30,6 +30,7 @@ ALLOWED_HOSTS = [
     '127.0.0.1',
     'subclimatic-sherri-nonprovocatively.ngrok-free.dev',
     'ostad-batch-09-2mvm.onrender.com',
+    'https://ostad-batch-09-2mvm.onrender.com',
     '.ngrok-free.dev',  # Allow all ngrok-free.dev subdomains
     '.ngrok.io',  # Allow all ngrok.io subdomains (for paid ngrok)
     'testtttttt-kf9v.onrender.com'
