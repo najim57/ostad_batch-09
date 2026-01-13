@@ -137,6 +137,5 @@ python manage.py test
 
 ## License
 
-This project is open source and available for educational purposes.
 
-This line is added from feature brnaches to test merge operation
+This line is added to check merge operation 
