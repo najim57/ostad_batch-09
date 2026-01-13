@@ -115,7 +115,7 @@ todo_project/
 
 ### Admin Interface
 
-Access the Django admin panel at `http://127.0.0.1:8000/admin/` (requires superuser account).
+Access the Django admin panel at `https://ostad-batch-09-2mvm.onrender.com/` from your internet
 
 ## Running Tests
 
