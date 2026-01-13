@@ -139,4 +139,4 @@ python manage.py test
 
 This project is open source and available for educational purposes.
 
-This Line is Added from feature branches to test the merging 
+This line is added from feature brnaches to test merge operation
